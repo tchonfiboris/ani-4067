@@ -1,0 +1,23 @@
+Un rayon :
+Entre les positions 3 et 4, avec un seul rayon, le volume bondit brusquement de 
+300 à 1000 (un saut de 700 millièmes) et la coupure passe-bas saute de 100 à 1000 
+dès que le rayon unique franchit le bord de l'ouverture. C'est faux physiquement 
+et perceptivement car une source sonore n'est pas un point infiniment fin et une 
+ouverture de 80 cm laisse passer l'onde de façon progressive au fur et à mesure 
+que le champ d'ouverture se dégage : un test binaire tout-ou-rien produit un 
+décrochage brutal et artificiel.
+
+La porte ouverte :
+À la position 3 (-150, 300), le rayon direct vers (0, 0) croise encore le mur 
+gauche vers x = -50 (b1 = 1), mais les deux rayons décalés passent par l'embrasure 
+de la porte entre -40 et +40 (b3 = 1 sur 3 bloqués). Deux rayons sur trois passent 
+donc par la porte ouverte, ce qui atténue modérément le son (v3 = 767, c3 = 700) 
+au lieu de le traiter comme totalement masqué.
+
+Loin ou caché :
+Dans le monde réel, les obstacles et la distance étouffent d'abord les hautes 
+fréquences (les aigus ont une longueur d'onde plus courte et sont davantage 
+absorbés, diffractés ou bloqués par les parois et l'air que les graves). 
+Couper le filtre passe-bas en plus de baisser le volume reproduit cet 
+assourdissement naturel (un son étouffé derrière un mur ou lointain) au lieu 
+de simplement baisser le niveau d'un son qui resterait clair et net.

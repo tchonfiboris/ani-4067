@@ -1,0 +1,19 @@
+Ce qu'on entend :
+Aux images 4 à 6, alors que le visiteur a cumulé 4000 mm (quatre mètres) 
+vers l'avant (-z) avec le manche, l'auditeur SANS reste figé à la position 
+de départ (0, 0) : il croit toujours la source à 3000 mm devant lui (image 4), 
+puis entend la source à DROITE (3001 mm) à l'image 5 quand la tête tourne d'un 
+quart de tour, et à GAUCHE (3000 mm) à l'image 6 quand elle tourne de trois 
+quarts de tour, alors qu'il a dépassé la source et qu'elle est en réalité 
+derrière lui.
+
+La correction :
+const long long listenerX = hx + ox, listenerZ = hz + oz;
+
+Pourquoi personne ne le signale :
+Oublier d'ajouter le décalage de monde à la position de l'auditeur ne 
+provoque ni erreur de compilation, ni exception, ni plantage à l'exécution : 
+les coordonnées et vecteurs restent valides et produisent un son spatialisé 
+plausible, mais décalé de la translation effectuée au manche. Comme la source 
+reste audible et réagit aux rotations de la tête, le bug passe inaperçu sans 
+test ou comparaison explicite avec le déplacement cumulé.

@@ -1,0 +1,22 @@
+La carte du lieu :
+Pour une carte qu'on consulte de temps en temps, je garderais l'ancrage à la main 
+(comme une carte tenue ou une tablette) ou éventuellement au corps : on peut la sortir 
+ou la consulter quand on en a besoin sans qu'elle encombre le champ de vision en permanence, 
+tout en restant accessible par un mouvement de main ou du regard. L'ancrage au monde fixe la 
+carte à un endroit précis du décor et oblige à y revenir physiquement, tandis que l'ancrage 
+à la tête colle l'information en continu devant les yeux.
+
+Le corps :
+À l'image 2, la tête a tourné d'un quart de tour (hk = 1) sans changer de position, 
+ce qui amène le panneau ancré au corps à passer en HORS : il reste à (0, -400) devant 
+la position d'origine au lieu de pivoter avec le regard. C'est précisément ce qu'on veut 
+pour une ceinture ou un repère corporel : le panneau suit les déplacements du joueur dans 
+l'espace sans lui tourner autour du visage dès qu'il regarde ailleurs, ce qui évite d'encombrer 
+la vue et garde un repère spatial stable.
+
+La tête :
+Même lorsque le panneau ancré à la tête est toujours VU, il suit chaque rotation de 
+la tête et garde la même position relative dans le champ de vision : dès qu'on essaie 
+de le regarder directement, il se déplace avec le regard et fuit le centre de vision. De 
+plus, un affichage collé à la tête reste imposé en permanence dans l'image et trop proche 
+du champ de vision utile, ce qui gêne la lecture confortable et l'exploration de la scène.
